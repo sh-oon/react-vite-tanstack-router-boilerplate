@@ -24,7 +24,7 @@
     "@changesets/cli": "^2.29.4",
     "@mono/tsconfig": "*",
     "husky": "^9",
-    "lint-staged": "^15",
+    "lint-staged": "^17",
     "turbo": "^2.5.8",
     "typescript": "^5"
   },
