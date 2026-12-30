@@ -41,7 +41,7 @@
     "@mono/tsconfig": "*",
     "@types/node": "^24.7.1",
     "@types/prompts": "^2.4.9",
-    "tsup": "^8",
+    "tsup": "^9",
     "typescript": "^5"
   },
   "engines": {

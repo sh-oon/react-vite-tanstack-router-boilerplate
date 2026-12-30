@@ -24,7 +24,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.2.5",
     "@mono/tsconfig": "*",
-    "tsup": "^8",
+    "tsup": "^9",
     "typescript": "^5",
     "vitest": "^3"
   }
